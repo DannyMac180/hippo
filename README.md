@@ -16,7 +16,8 @@ Every coding agent now ships its own private memory store. That traps your decis
 
 ## Go deeper
 
-I write [**Attention Heads**](https://attentionheads.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=hippo) — deep, evidence-backed writing on AI, cognition, and agentic engineering. The **Agentic Engineering Field Notes** series is where I publish practical advice on the craft of using AI. [Subscribe](https://attentionheads.substack.com/subscribe?utm_source=github&utm_medium=readme&utm_campaign=hippo) to get new posts to your inbox.
+> **An Attention Heads Open-Source Build**  
+> Shared memory for multi-agent workflows—free and local-first. Read the architecture notes and companion dispatches at **[attentionheads.ai/s/agent-skills](https://www.attentionheads.ai/s/agent-skills?utm_source=github&utm_medium=readme&utm_campaign=hippo)** or [subscribe free](https://www.attentionheads.ai/subscribe?utm_source=github&utm_medium=readme&utm_campaign=hippo) for new releases.
 
 ## Set up with your agent in 60 seconds
 
